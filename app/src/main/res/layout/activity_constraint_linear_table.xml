@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".ConstraintLinearTableActivity">
+
+    <!-- Top header constrained to parent top, start, and end -->
+    <TextView
+        android:id="@+id/tv_clt_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/clt_heading"
+        android:textColor="@color/primary_blue"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Section 1: LinearLayout nested inside ConstraintLayout -->
+    <TextView
+        android:id="@+id/tv_clt_linear_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/clt_linear_section_title"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_clt_title" />
+
+    <LinearLayout
+        android:id="@+id/ll_section"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@color/surface_card"
+        android:orientation="vertical"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_clt_linear_label">
+
+        <!-- layout_gravity positions this child inside its parent LinearLayout -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/primary_blue_light"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="@string/clt_centered_label"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <!-- Horizontal LinearLayout using 0dp width + layout_weight (1 : 2 : 1) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@color/primary_blue"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="@string/clt_weight_1"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="2"
+                android:background="@color/accent_orange"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="@string/clt_weight_2"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@color/teal_700"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="@string/clt_weight_1"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Section 2: TableLayout nested inside ConstraintLayout -->
+    <TextView
+        android:id="@+id/tv_clt_table_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/clt_table_section_title"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ll_section" />
+
+    <!-- stretchColumns="*" stretches all columns evenly to fill the table width -->
+    <TableLayout
+        android:id="@+id/tl_section"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@color/surface_card"
+        android:padding="8dp"
+        android:stretchColumns="*"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_clt_table_label">
+
+        <!-- Header Row -->
+        <TableRow android:background="@color/table_header_bg">
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_col_unit"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_col_topic"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:gravity="end"
+                android:padding="8dp"
+                android:text="@string/clt_col_hours"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <!-- Data Row 1 -->
+        <TableRow>
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row1_unit"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row1_topic"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:gravity="end"
+                android:padding="8dp"
+                android:text="@string/clt_row1_hours"
+                android:textColor="@color/text_primary" />
+        </TableRow>
+
+        <!-- Data Row 2 (alternating background) -->
+        <TableRow android:background="@color/table_row_alt">
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row2_unit"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row2_topic"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:gravity="end"
+                android:padding="8dp"
+                android:text="@string/clt_row2_hours"
+                android:textColor="@color/text_primary" />
+        </TableRow>
+
+        <!-- Data Row 3 -->
+        <TableRow>
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row3_unit"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:padding="8dp"
+                android:text="@string/clt_row3_topic"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:gravity="end"
+                android:padding="8dp"
+                android:text="@string/clt_row3_hours"
+                android:textColor="@color/text_primary" />
+        </TableRow>
+
+        <!-- Footer Row using layout_span="3" to merge all 3 columns -->
+        <TableRow android:background="@color/primary_blue_light">
+
+            <TextView
+                android:layout_span="3"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="@string/clt_table_footer"
+                android:textColor="@color/primary_blue"
+                android:textStyle="bold" />
+        </TableRow>
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

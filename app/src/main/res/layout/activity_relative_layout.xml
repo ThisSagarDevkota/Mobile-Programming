@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".RelativeLayoutActivity">
+
+    <!-- Positioned at top-center of parent -->
+    <TextView
+        android:id="@+id/tv_rel_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:text="@string/rel_heading"
+        android:textColor="@color/primary_blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Label aligned to baseline of et_rel_username -->
+    <TextView
+        android:id="@+id/tv_rel_user_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/et_rel_username"
+        android:layout_alignParentStart="true"
+        android:text="@string/rel_label_username"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+    <!-- Positioned below title and to the end of tv_rel_user_label -->
+    <EditText
+        android:id="@+id/et_rel_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_rel_title"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="20dp"
+        android:layout_toEndOf="@id/tv_rel_user_label"
+        android:hint="@string/rel_hint_username"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:id="@+id/tv_rel_role_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/et_rel_role"
+        android:layout_alignParentStart="true"
+        android:text="@string/rel_label_role"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/et_rel_role"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_rel_username"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        android:layout_toEndOf="@id/tv_rel_role_label"
+        android:hint="@string/rel_hint_role"
+        android:inputType="text" />
+
+    <!-- Submit pinned to parent end, Clear placed to the start of Submit -->
+    <Button
+        android:id="@+id/btn_rel_submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_rel_role"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="12dp"
+        android:text="@string/rel_btn_submit"
+        app:backgroundTint="@color/primary_blue" />
+
+    <Button
+        android:id="@+id/btn_rel_clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_rel_role"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="8dp"
+        android:layout_toStartOf="@id/btn_rel_submit"
+        android:text="@string/rel_btn_clear"
+        app:backgroundTint="@color/text_secondary" />
+
+    <!-- Visual Alignment Showcase inside a nested RelativeLayout -->
+    <RelativeLayout
+        android:id="@+id/rl_alignment_box"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_below="@id/btn_rel_submit"
+        android:layout_marginTop="20dp"
+        android:background="@color/primary_blue_light"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:background="@color/primary_blue"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:text="@string/rel_chip_top_start"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:background="@color/primary_blue"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:text="@string/rel_chip_top_end"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@color/accent_orange"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:text="@string/rel_chip_center"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:background="@color/teal_700"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:text="@string/rel_chip_bottom_start"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:background="@color/teal_700"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:text="@string/rel_chip_bottom_end"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </RelativeLayout>
+
+    <!-- Footer pinned to bottom-center of parent -->
+    <TextView
+        android:id="@+id/tv_rel_footer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:text="@string/rel_footer"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp" />
+
+</RelativeLayout>

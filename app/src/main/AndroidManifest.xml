@@ -20,6 +20,30 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".ConstraintLinearTableActivity"
+            android:exported="false"
+            android:label="@string/title_constraint_linear_table"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".RelativeLayoutActivity"
+            android:exported="false"
+            android:label="@string/title_relative_layout"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".WidgetsDemoActivity"
+            android:exported="false"
+            android:label="@string/title_widgets_demo"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".EventHandlingActivity"
+            android:exported="false"
+            android:label="@string/title_event_handling"
+            android:parentActivityName=".MainActivity" />
     </application>
 
 </manifest>

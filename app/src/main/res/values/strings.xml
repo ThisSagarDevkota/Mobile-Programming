@@ -1,3 +1,127 @@
 <resources>
     <string name="app_name">Mobile Programming</string>
+
+    <!-- MainActivity Hub -->
+    <string name="unit3_hub_title">Unit 3: Designing the UI</string>
+    <string name="unit3_hub_subtitle">Select a practical demo to explore layouts, widgets, event handling, and resources.</string>
+    <string name="btn_constraint_linear_table">1. Constraint, Linear &amp; Table Layout</string>
+    <string name="btn_relative_layout">2. Relative Layout</string>
+    <string name="btn_widgets_demo">3. Widgets, Strings &amp; Colors</string>
+    <string name="btn_event_handling">4. Event Handling</string>
+
+    <!-- Activity Titles -->
+    <string name="title_constraint_linear_table">Constraint, Linear &amp; Table</string>
+    <string name="title_relative_layout">RelativeLayout Demo</string>
+    <string name="title_widgets_demo">Widgets, Strings &amp; Colors</string>
+    <string name="title_event_handling">Event Handling Demo</string>
+
+    <!-- Activity 1: Constraint + Linear + Table -->
+    <string name="clt_heading">Nested LinearLayout &amp; TableLayout in ConstraintLayout</string>
+    <string name="clt_linear_section_title">1. LinearLayout (Vertical + Weighted Horizontal)</string>
+    <string name="clt_centered_label">Centered via layout_gravity=&quot;center_horizontal&quot;</string>
+    <string name="clt_weight_1">Weight 1</string>
+    <string name="clt_weight_2">Weight 2</string>
+    <string name="clt_table_section_title">2. TableLayout (stretchColumns &amp; layout_span)</string>
+    <string name="clt_col_unit">Unit</string>
+    <string name="clt_col_topic">Topic</string>
+    <string name="clt_col_hours">Hours</string>
+    <string name="clt_row1_unit">3.1</string>
+    <string name="clt_row1_topic">Layouts</string>
+    <string name="clt_row1_hours">2.0</string>
+    <string name="clt_row2_unit">3.2</string>
+    <string name="clt_row2_topic">Widgets</string>
+    <string name="clt_row2_hours">1.5</string>
+    <string name="clt_row3_unit">3.3</string>
+    <string name="clt_row3_topic">Events &amp; Resources</string>
+    <string name="clt_row3_hours">1.5</string>
+    <string name="clt_table_footer">Total Unit 3 Load: 5 Hours (layout_span=&quot;3&quot;)</string>
+
+    <!-- Activity 2: RelativeLayout -->
+    <string name="rel_heading">RelativeLayout Positioning</string>
+    <string name="rel_label_username">Username:</string>
+    <string name="rel_hint_username">Enter username</string>
+    <string name="rel_label_role">Role:</string>
+    <string name="rel_hint_role">e.g. Student / Instructor</string>
+    <string name="rel_btn_clear">Clear</string>
+    <string name="rel_btn_submit">Submit</string>
+    <string name="rel_chip_top_start">Top-Start</string>
+    <string name="rel_chip_top_end">Top-End</string>
+    <string name="rel_chip_center">Center In Parent</string>
+    <string name="rel_chip_bottom_start">Bottom-Start</string>
+    <string name="rel_chip_bottom_end">Bottom-End</string>
+    <string name="rel_footer">Pinned to Bottom via layout_alignParentBottom=&quot;true&quot;</string>
+    <string name="rel_toast_submitted">Submitted: %1$s (%2$s)</string>
+    <string name="rel_toast_empty">Please enter both username and role.</string>
+
+    <!-- Activity 3: Widgets, Strings & Colors -->
+    <string name="widgets_heading">Student Registration Form</string>
+    <string name="hint_full_name">Enter full name</string>
+    <string name="hint_email">Enter email address</string>
+    <string name="hint_password">Enter password (max 20 chars)</string>
+    <string name="label_gender">Gender (RadioGroup &amp; RadioButton):</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+    <string name="label_program">Program (Spinner via Java ArrayAdapter):</string>
+    <string name="label_semester">Semester (Spinner via XML entries):</string>
+    <string name="label_skills">Skills (CheckBox):</string>
+    <string name="skill_java">Java</string>
+    <string name="skill_kotlin">Kotlin</string>
+    <string name="skill_flutter">Flutter</string>
+    <string name="agree_terms">I agree to the course terms</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_register">Register</string>
+    <string name="result_placeholder">Registration summary will appear here.</string>
+    <string name="error_missing_fields">Please enter your name, email, and agree to the terms.</string>
+    <string name="registration_summary">Registered Successfully!\nName: %1$s\nEmail: %2$s\nGender: %3$s\nProgram: %4$s (%5$s)\nSkills: %6$s</string>
+    <string name="not_selected">Not selected</string>
+    <string name="none">None</string>
+
+    <!-- Activity 4: Event Handling -->
+    <string name="event_banner_initial">Event Log: Interact with any control below.</string>
+    <string name="event_sec_clicks">1. Button Click Listeners</string>
+    <string name="btn_anonymous_click">1. Anonymous Inner Class Click</string>
+    <string name="btn_lambda_click">2. Lambda Click (Counter)</string>
+    <string name="click_counter_text">Lambda Click Count: %1$d</string>
+    <string name="btn_long_click">3. Long Click Me (Press &amp; Hold)</string>
+    <string name="event_sec_shared">2. Shared Activity OnClickListener &amp; Colors</string>
+    <string name="btn_color_teal">Teal Preview</string>
+    <string name="btn_color_orange">Orange Preview</string>
+    <string name="color_preview_label">Color Preview Box</string>
+    <string name="event_sec_widgets">3. Widget Change &amp; Selection Listeners</string>
+    <string name="cb_highlight_banner">Highlight Event Banner (OnCheckedChangeListener)</string>
+    <string name="label_difficulty">Difficulty (RadioGroup OnCheckedChangeListener):</string>
+    <string name="diff_easy">Easy</string>
+    <string name="diff_medium">Medium</string>
+    <string name="diff_hard">Hard</string>
+    <string name="label_fav_topic">Topic (Spinner OnItemSelectedListener):</string>
+
+    <!-- String Arrays -->
+    <string-array name="programs">
+        <item>BCA</item>
+        <item>BSc CSIT</item>
+        <item>BIT</item>
+        <item>BIM</item>
+    </string-array>
+
+    <string-array name="semesters">
+        <item>1st Semester</item>
+        <item>2nd Semester</item>
+        <item>3rd Semester</item>
+        <item>4th Semester</item>
+        <item>5th Semester</item>
+        <item>6th Semester</item>
+        <item>7th Semester</item>
+        <item>8th Semester</item>
+    </string-array>
+
+    <string-array name="favorite_topics">
+        <item>Select a Unit 3 Topic</item>
+        <item>LinearLayout</item>
+        <item>RelativeLayout</item>
+        <item>TableLayout</item>
+        <item>ConstraintLayout</item>
+        <item>Android Widgets</item>
+        <item>Event Handling</item>
+    </string-array>
 </resources>
