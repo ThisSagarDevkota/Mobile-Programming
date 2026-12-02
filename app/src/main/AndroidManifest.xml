@@ -20,6 +20,36 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".LifecycleDemoActivity"
+            android:exported="false"
+            android:label="@string/title_lifecycle_demo"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".StudentListActivity"
+            android:exported="false"
+            android:label="@string/title_student_list"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".StudentProfileActivity"
+            android:exported="false"
+            android:label="@string/title_student_profile"
+            android:parentActivityName=".StudentListActivity" />
+
+        <activity
+            android:name=".ImplicitIntentsActivity"
+            android:exported="false"
+            android:label="@string/title_implicit_intents"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".LayoutDataActivity"
+            android:exported="false"
+            android:label="@string/title_layout_data"
+            android:parentActivityName=".MainActivity" />
     </application>
 
 </manifest>

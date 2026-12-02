@@ -1,3 +1,93 @@
 <resources>
     <string name="app_name">Mobile Programming</string>
+
+    <!-- MainActivity Hub -->
+    <string name="unit4_hub_title">Unit 4: Android Activity</string>
+    <string name="unit4_hub_subtitle">Explore Activity lifecycle, passing data &amp; getting results back, implicit intents, and dynamic layout data.</string>
+    <string name="btn_lifecycle_demo">1. Activity Lifecycle</string>
+    <string name="btn_student_attendance">2. Student Attendance (Data &amp; Result)</string>
+    <string name="btn_implicit_intents">3. Implicit Intents</string>
+    <string name="btn_layout_data">4. Get &amp; Set Layout Data</string>
+
+    <!-- Activity Titles -->
+    <string name="title_lifecycle_demo">Activity Lifecycle</string>
+    <string name="title_student_list">Students Attendance</string>
+    <string name="title_student_profile">Student Profile</string>
+    <string name="title_implicit_intents">Implicit Intents</string>
+    <string name="title_layout_data">Get &amp; Set Layout Data</string>
+
+    <!-- Demo 1: Lifecycle -->
+    <string name="lifecycle_heading">Activity Lifecycle &amp; State</string>
+    <string name="lifecycle_hint">Rotate the screen, press Home, or tap Finish to observe all 7 callbacks (also logged in Logcat under tag LifecycleDemo).</string>
+    <string name="lifecycle_counter_label">Rotation-Safe Counter: %1$d</string>
+    <string name="btn_increment">Increment (+1)</string>
+    <string name="btn_clear_log">Clear Log</string>
+    <string name="btn_finish_activity">Finish Activity</string>
+
+    <!-- Demo 2: Student Attendance (Passing Data & Getting Result) -->
+    <string name="student_list_heading">Students Attendance</string>
+    <string name="student_list_subtitle">Tap any student to open their profile and mark attendance.</string>
+    <string name="attendance_summary_format">Marked: %1$d / %2$d</string>
+    <string name="col_student_name">Name</string>
+    <string name="col_attendance">Attendance</string>
+    <string name="attendance_not_marked">Not Marked</string>
+    <string name="attendance_present">Present</string>
+    <string name="attendance_absent">Absent</string>
+    <string name="attendance_late">Late</string>
+    <string name="attendance_updated_toast">Updated %1$s: %2$s</string>
+    <string name="attendance_cancelled_toast">Attendance update cancelled</string>
+
+    <string name="profile_header_label">Student Profile</string>
+    <string name="profile_current_attendance">Current Attendance: %1$s</string>
+    <string name="profile_mark_label">Mark Attendance:</string>
+    <string name="profile_note_hint">Optional remark (e.g. On time, Sick leave)</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save_attendance">Save &amp; Return</string>
+    <string name="error_select_attendance">Please select an attendance status.</string>
+
+    <string-array name="student_names">
+        <item>Bishal Dhungel</item>
+        <item>Nandalal Mandal</item>
+        <item>Lal Jung Magar</item>
+        <item>Om Bhadur Adhikari</item>
+        <item>Tekendra Bhattrai</item>
+    </string-array>
+
+    <!-- Demo 3: Implicit Intents -->
+    <string name="implicit_heading">Implicit Intents Demo</string>
+    <string name="implicit_web_label">1. Open Webpage (ACTION_VIEW)</string>
+    <string name="implicit_web_default">https://developer.android.com</string>
+    <string name="implicit_web_hint">Enter URL</string>
+    <string name="btn_open_web">Open in Browser</string>
+    <string name="implicit_dial_label">2. Dial Phone Number (ACTION_DIAL)</string>
+    <string name="implicit_dial_default">9800000000</string>
+    <string name="implicit_dial_hint">Enter phone number</string>
+    <string name="btn_dial_phone">Open Dialer</string>
+    <string name="implicit_share_label">3. Share Text (ACTION_SEND)</string>
+    <string name="implicit_share_default">Learning Android Intents in Unit 4!</string>
+    <string name="implicit_share_hint">Enter message to share</string>
+    <string name="btn_share_text">Share Message</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="error_no_app_found">No app found on this device to handle this action.</string>
+
+    <!-- Demo 4: Get & Set Layout Data -->
+    <string name="layout_data_heading">Student Marks Evaluator</string>
+    <string name="layout_data_subtitle">Get input from EditText views, validate it, and set formatted output to TextViews.</string>
+    <string name="hint_student_name">Enter student name</string>
+    <string name="hint_student_marks">Enter marks (0 - 100)</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_evaluate">Evaluate</string>
+    <string name="output_name_default">Student: --</string>
+    <string name="output_marks_default">Marks: --</string>
+    <string name="output_result_default">Result: --</string>
+    <string name="output_name_format">Student: %1$s</string>
+    <string name="output_marks_format">Marks: %1$d / 100</string>
+    <string name="output_result_format">Result: %1$s</string>
+    <string name="grade_distinction">Distinction (Pass)</string>
+    <string name="grade_first_division">First Division (Pass)</string>
+    <string name="grade_pass">Pass</string>
+    <string name="grade_fail">Fail</string>
+    <string name="error_empty_name">Student name is required</string>
+    <string name="error_empty_marks">Marks are required</string>
+    <string name="error_invalid_marks">Enter marks between 0 and 100</string>
 </resources>
