@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ctx_blue"
+        android:title="@string/ctx_blue" />
+
+    <item
+        android:id="@+id/ctx_orange"
+        android:title="@string/ctx_orange" />
+
+    <item
+        android:id="@+id/ctx_reset"
+        android:title="@string/ctx_reset" />
+
+</menu>
